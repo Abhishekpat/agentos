@@ -1,0 +1,5 @@
+{
+  "name": "AgentOS",
+  "description": "A conversational operating system for multi-agent orchestration and autonomous execution.",
+  "requestFramePermissions": []
+}
